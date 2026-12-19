@@ -1,0 +1,99 @@
+﻿<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="256dp"
+    android:height="256dp"
+    android:viewportWidth="256"
+    android:viewportHeight="256">
+
+    <!-- App icon background -->
+    <path android:pathData="M64,8 H192 A56,56 0 0 1 248,64 V192 A56,56 0 0 1 192,248 H64 A56,56 0 0 1 8,192 V64 A56,56 0 0 1 64,8 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="8"
+                android:startY="8"
+                android:endX="248"
+                android:endY="248"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF202D3C" />
+                <item android:offset="1" android:color="#FF101923" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Subtle code brackets -->
+    <path
+        android:pathData="M57,112 L43,128 L57,144"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF536779"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M199,112 L213,128 L199,144"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF536779"
+        android:strokeWidth="7"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Android antennas -->
+    <path
+        android:pathData="M104,72 L91,53"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF3DDC84"
+        android:strokeWidth="7"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M152,72 L165,53"
+        android:fillColor="#00000000"
+        android:strokeColor="#FF3DDC84"
+        android:strokeWidth="7"
+        android:strokeLineCap="round" />
+
+    <!-- Android head -->
+    <path android:pathData="M76,111 C76,81 99,64 128,64 C157,64 180,81 180,111 L180,119 L76,119 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="128"
+                android:startY="64"
+                android:endX="128"
+                android:endY="119"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF69F0AE" />
+                <item android:offset="1" android:color="#FF3DDC84" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Android eyes -->
+    <path android:pathData="M105,89 A5,5 0 1,1 105,99 A5,5 0 1,1 105,89 Z" android:fillColor="#FF152431" />
+    <path android:pathData="M151,89 A5,5 0 1,1 151,99 A5,5 0 1,1 151,89 Z" android:fillColor="#FF152431" />
+
+    <!-- Android body / modular core -->
+    <path android:pathData="M94,130 H162 A15,15 0 0 1 177,145 V180 A15,15 0 0 1 162,195 H94 A15,15 0 0 1 79,180 V145 A15,15 0 0 1 94,130 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="128"
+                android:startY="130"
+                android:endX="128"
+                android:endY="195"
+                android:type="linear">
+                <item android:offset="0" android:color="#FF69F0AE" />
+                <item android:offset="1" android:color="#FF3DDC84" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Modular component indicators -->
+    <path android:pathData="M97.5,145 H118.5 A3.5,3.5 0 0 1 122,148.5 A3.5,3.5 0 0 1 118.5,152 H97.5 A3.5,3.5 0 0 1 94,148.5 A3.5,3.5 0 0 1 97.5,145 Z" android:fillColor="#FF152431" />
+    <path android:pathData="M97.5,160 H133.5 A3.5,3.5 0 0 1 137,163.5 A3.5,3.5 0 0 1 133.5,167 H97.5 A3.5,3.5 0 0 1 94,163.5 A3.5,3.5 0 0 1 97.5,160 Z" android:fillColor="#FF152431" />
+    <path android:pathData="M97.5,175 H109.5 A3.5,3.5 0 0 1 113,178.5 A3.5,3.5 0 0 1 109.5,182 H97.5 A3.5,3.5 0 0 1 94,178.5 A3.5,3.5 0 0 1 97.5,175 Z" android:fillColor="#FF152431" />
+
+    <!-- Side connectors -->
+    <path android:pathData="M66,143 V171" android:fillColor="#00000000" android:strokeColor="#FF3DDC84" android:strokeWidth="8" android:strokeLineCap="round" />
+    <path android:pathData="M190,143 V171" android:fillColor="#00000000" android:strokeColor="#FF3DDC84" android:strokeWidth="8" android:strokeLineCap="round" />
+
+    <!-- Bottom modular foundation -->
+    <path android:pathData="M94.5,204 H161.5 A3.5,3.5 0 0 1 165,207.5 A3.5,3.5 0 0 1 161.5,211 H94.5 A3.5,3.5 0 0 1 91,207.5 A3.5,3.5 0 0 1 94.5,204 Z" android:fillColor="#FF536779" />
+    <path android:pathData="M107.5,217 H148.5 A2.5,2.5 0 0 1 151,219.5 A2.5,2.5 0 0 1 148.5,222 H107.5 A2.5,2.5 0 0 1 105,219.5 A2.5,2.5 0 0 1 107.5,217 Z" android:fillColor="#FF536779" />
+</vector>
